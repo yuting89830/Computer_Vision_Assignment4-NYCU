@@ -1,0 +1,90 @@
+[Epoch 5] mIoU: 0.3141, Mean PSNR: 15.81 dB
+Cushion IoU: 0.9166
+Armrest IoU: 0.5268
+Leg IoU: 0.1292
+Seat base IoU: 0.0019
+Backrest IoU: 0.3105
+Background IoU: 0.0000
+mIoU: 0.3141, PSNR: 15.81 dB
+
+[Epoch 10] mIoU: 0.5402, Mean PSNR: 18.72 dB
+Cushion IoU: 0.9427
+Armrest IoU: 0.6780
+Leg IoU: 0.6896
+Seat base IoU: 0.4340
+Backrest IoU: 0.4966
+Background IoU: 0.0000
+mIoU: 0.5402, PSNR: 18.72 dB
+
+[Epoch 15] mIoU: 0.6382, Mean PSNR: 21.46 dB
+Cushion IoU: 0.9439
+Armrest IoU: 0.7708
+Leg IoU: 0.8128
+Seat base IoU: 0.7603
+Backrest IoU: 0.5413
+Background IoU: 0.0000
+mIoU: 0.6382, PSNR: 21.46 dB
+
+[Epoch 20] mIoU: 0.6714, Mean PSNR: 22.99 dB
+Cushion IoU: 0.9441
+Armrest IoU: 0.8346
+Leg IoU: 0.8325
+Seat base IoU: 0.8547
+Backrest IoU: 0.5624
+Background IoU: 0.0000
+mIoU: 0.6714, PSNR: 22.99 dB
+
+[Epoch 25] mIoU: 0.6684, Mean PSNR: 23.58 dB
+Cushion IoU: 0.9293
+Armrest IoU: 0.8329
+Leg IoU: 0.8402
+Seat base IoU: 0.8790
+Backrest IoU: 0.5290
+Background IoU: 0.0000
+mIoU: 0.6684, PSNR: 23.58 dB
+
+[Epoch 30] mIoU: 0.8073, Mean PSNR: 23.42 dB
+Cushion IoU: 0.9433
+Armrest IoU: 0.8288
+Leg IoU: 0.8447
+Seat base IoU: 0.8824
+Backrest IoU: 0.5376
+Background IoU: nan
+mIoU: 0.8073, PSNR: 23.42 dB
+
+[Epoch 35] mIoU: 0.6760, Mean PSNR: 23.36 dB
+Cushion IoU: 0.9310
+Armrest IoU: 0.8213
+Leg IoU: 0.8364
+Seat base IoU: 0.9139
+Backrest IoU: 0.5536
+Background IoU: 0.0000
+mIoU: 0.6760, PSNR: 23.36 dB
+
+[Epoch 40] mIoU: 0.8081, Mean PSNR: 23.28 dB
+Cushion IoU: 0.9296
+Armrest IoU: 0.8268
+Leg IoU: 0.8253
+Seat base IoU: 0.8869
+Backrest IoU: 0.5718
+Background IoU: nan
+mIoU: 0.8081, PSNR: 23.28 dB
+
+[Epoch 45] mIoU: 0.8277, Mean PSNR: 24.12 dB
+Cushion IoU: 0.9396
+Armrest IoU: 0.8517
+Leg IoU: 0.8341
+Seat base IoU: 0.9197
+Backrest IoU: 0.5935
+Background IoU: nan
+mIoU: 0.8277, PSNR: 24.12 dB
+
+[Epoch 50] mIoU: 0.8134, Mean PSNR: 23.48 dB
+Cushion IoU: 0.9176
+Armrest IoU: 0.8345
+Leg IoU: 0.8440
+Seat base IoU: 0.9051
+Backrest IoU: 0.5655
+Background IoU: nan
+mIoU: 0.8134, PSNR: 23.48 dB
+
